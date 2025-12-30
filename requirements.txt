@@ -1,0 +1,18 @@
+# Flight Delay Tracker Requirements
+
+# Core dependencies
+requests>=2.31.0
+python-dateutil>=2.8.2
+
+# Optional: For SMS notifications via Twilio
+twilio>=8.10.0
+
+# Optional: For Windows desktop notifications
+win10toast>=0.9; sys_platform == 'win32'
+
+# Optional: For better HTTP handling
+urllib3>=2.0.0
+
+# Optional: For enhanced terminal output
+colorama>=0.4.6
+rich>=13.7.0

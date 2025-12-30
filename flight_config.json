@@ -1,0 +1,37 @@
+{
+  "flights": [
+    {
+      "flight_number": "TK4751",
+      "airline": "Turkish Airlines",
+      "origin": "BOM",
+      "origin_name": "Mumbai",
+      "destination": "IST",
+      "destination_name": "Istanbul",
+      "scheduled_departure": "2025-12-30T06:45:00",
+      "scheduled_arrival": "2025-12-30T11:20:00",
+      "terminal": "2",
+      "alert_threshold_minutes": 30
+    },
+    {
+      "flight_number": "TK1",
+      "airline": "Turkish Airlines",
+      "origin": "IST",
+      "origin_name": "Istanbul",
+      "destination": "JFK",
+      "destination_name": "New York JFK",
+      "scheduled_departure": "2025-12-30T15:15:00",
+      "scheduled_arrival": "2025-12-30T18:10:00",
+      "terminal": "1",
+      "alert_threshold_minutes": 30
+    }
+  ],
+  "notification_settings": {
+    "email": "",
+    "phone": "",
+    "check_interval_minutes": 15
+  },
+  "api_keys": {
+    "aviationstack": "",
+    "flightaware": ""
+  }
+}
